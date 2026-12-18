@@ -4,8 +4,8 @@
 ---
 
 <p align="justify">Olá, bem-vindo(a) ao meu repositório.<br>
-Me chamo Nicolas Bentes, tenho 22 anos e resido em Belém do Pará. Sou desenvolvedor front-end JR ainda sem experiência formal no mercado mas em constante desenvolvimento por meio de projetos pessoais e públicos disponíveis neste github.<br>
-Atualmente estou no 4° semestre de CIÊNCIA DA COMPUTAÇÃO mas sou formado como técnico de informática e faço cursos das linguagens JAVA e PYTHON, buscando ampliar meus conhecimentos e evoluir profissionalmente na área de desenvolvimento.<br>
+Me chamo Nicolas Bentes, tenho 23 anos e resido em Belém do Pará. Sou desenvolvedor front-end JR ainda sem experiência formal no mercado mas em constante desenvolvimento por meio de projetos pessoais e públicos disponíveis neste github.<br>
+Atualmente estou no 3° semestre de Análise e Desenvolvimento de Sistemas pela faculdade UNAMA e já sou formado como técnico de informática, busco ampliar meus conhecimentos e evoluir profissionalmente na área de desenvolvimento. Atualmente tenho desenvolvido alguns projetos com vibe coding enquanto aprendo durante o curso.<br>
     <img
         title="Porfólio"
         a=""
